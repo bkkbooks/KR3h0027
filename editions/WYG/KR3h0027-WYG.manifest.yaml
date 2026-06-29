@@ -1,0 +1,58 @@
+canonical_identifier: bkk:krp/KR3h0027/WYG/v1
+canonical_location: https://kanripo.org/bkk/KR3h0027/WYG/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 山水純全集
+  date: '2015-08-24 23:14:32.308607'
+  source:
+    repository: kanripo
+    path: KR3h0027
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR3h0027_000-WYG.yaml, hash: 'sha256:75c53d617997e52c5b5729e4134847920ed5a0e19eeb47671927d063145f9a2a'}
+  - {seq: 1, filename: KR3h0027_001-WYG.yaml, hash: 'sha256:45eaa477cd97649f5295399d8ecdcb4b15a2a829d6c83da99aa0493e6611a6a9'}
+  - {seq: 2, filename: KR3h0027_002-WYG.yaml, hash: 'sha256:026165bd944d9bef0e2bb55c2b00407b2b3b94f89a99d9061b7930542c4b8f4a'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR3h0027_000-WYG.markers.yaml, hash: 'sha256:aa53c53177641b39c581a8cc549627c9d7e089f087ac1d9728698ca99b4194b2'}
+  - {seq: 1, role: markers, filename: assets/KR3h0027_001-WYG.markers.yaml, hash: 'sha256:606410a99e6f7c2033a3a52a8a43509bb6e6f2081a7dd752e908d6f38f404b8f'}
+  - {seq: 2, role: markers, filename: assets/KR3h0027_002-WYG.markers.yaml, hash: 'sha256:b7cda72f1b13c975c42bf8e18a0083ca43e2f9a961d44299c71eac4aba3d3043'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR3h0027_WYG_000-1a
+    span:
+    - body
+    - 0
+    - 385
+  label: 提要
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR3h0027_WYG_001-1a
+    span:
+    - body
+    - 0
+    - 6584
+  label: 山水純全集
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR3h0027_WYG_002-1a
+    span:
+    - body
+    - 0
+    - 7
+  label: 後序
+  type: section
+  level: 1
+hash: sha256:b6d6519dd7510fe602e54c08f77841ac4a083015d2069420081c640d204bef2a
