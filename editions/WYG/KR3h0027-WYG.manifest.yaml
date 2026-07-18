@@ -21,7 +21,7 @@ assets:
   - {seq: 1, filename: KR3h0027_001-WYG.yaml, hash: 'sha256:45eaa477cd97649f5295399d8ecdcb4b15a2a829d6c83da99aa0493e6611a6a9'}
   - {seq: 2, filename: KR3h0027_002-WYG.yaml, hash: 'sha256:026165bd944d9bef0e2bb55c2b00407b2b3b94f89a99d9061b7930542c4b8f4a'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3h0027_000-WYG.markers.yaml, hash: 'sha256:aa53c53177641b39c581a8cc549627c9d7e089f087ac1d9728698ca99b4194b2'}
+  - {seq: 0, role: markers, filename: assets/KR3h0027_000-WYG.markers.yaml, hash: 'sha256:5e15939011bb99d5fbde2bf20f42c2a676ce3e8695ad15258f52baad1edeef77'}
   - {seq: 1, role: markers, filename: assets/KR3h0027_001-WYG.markers.yaml, hash: 'sha256:606410a99e6f7c2033a3a52a8a43509bb6e6f2081a7dd752e908d6f38f404b8f'}
   - {seq: 2, role: markers, filename: assets/KR3h0027_002-WYG.markers.yaml, hash: 'sha256:b7cda72f1b13c975c42bf8e18a0083ca43e2f9a961d44299c71eac4aba3d3043'}
 table_of_contents:
@@ -55,4 +55,4 @@ table_of_contents:
   label: 後序
   type: section
   level: 1
-hash: sha256:b6d6519dd7510fe602e54c08f77841ac4a083015d2069420081c640d204bef2a
+hash: sha256:8eca9c7468bcc459e7f5197b6e71860fc754dce417465cb16fb87d492a4ad88a
